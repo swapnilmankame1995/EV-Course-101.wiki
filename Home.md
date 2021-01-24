@@ -20,7 +20,7 @@
 * [Mini-Milestone](https://github.com/swapnilmankame1995/EV-course/wiki/Mini-Milestone)
 
 **TG 3: Mathematically Modelling an electric vehicle**
-* [Selecting the target specification for the car.](https://github.com/swapnilmankame1995/EV-Course-101/wiki/Selecting-the-target-specifications-for-the-car.)
+* [Selecting the target specification for the bike.](https://github.com/swapnilmankame1995/EV-Course-101/wiki/Selecting-the-target-specifications-for-the-car.)
 * [Fixing Target specs and Calculating Traction force. {Quiz}](https://github.com/swapnilmankame1995/EV-Course-101/wiki/Finalizing-target-Specifications-and-Calculating-Traction-force.)
 * [Calculating Energy consumption{Software simulation in Scilab and Xcos} - Part 1](https://github.com/swapnilmankame1995/EV-Course-101/wiki/Calculating-Energy-consumption%7BSoftware-simulation-in-Scilab-and-Xcos%7D---Part-1)
 * [Calculating Energy consumption{Software simulation in Scilab and Xcos} - Part 2](https://github.com/swapnilmankame1995/EV-Course-101/wiki/Calculating-Energy-consumption%7BSoftware-simulation-in-Scilab-and-Xcos%7D---Part-2)
