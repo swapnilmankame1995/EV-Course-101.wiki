@@ -27,4 +27,4 @@
 * [(Bonus) Calculating vehicle range ](https://github.com/swapnilmankame1995/EV-Course-101/wiki/%5BBonus%5D-Calculating-range-for-any-vehicle-specifications-without-simulation)
 
 
-[**Milestone Target**](https://github.com/swapnilmankame1995/EV-course/wiki/Milestone)
+[**Milestone Target**](https://github.com/swapnilmankame1995/EV-Course-101/wiki/Its-Time-to-Design-your-own-Electric-bike)
