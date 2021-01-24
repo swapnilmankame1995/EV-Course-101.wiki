@@ -10,7 +10,7 @@
 * [A bit of History](https://github.com/swapnilmankame1995/EV-course/wiki/A-bit-of-History!)
 * [How do electric cars help the environment?](https://github.com/swapnilmankame1995/EV-course/wiki/Why-studying-about-electric-vehicles-is-important.)
 * [Why studying about electric vehicles is important.](https://github.com/swapnilmankame1995/EV-course/wiki/Why-studying-about-electric-vehicles-is-important.)
-* [The basic differences between ICE vehicles and EVs](https://github.com/swapnilmankame1995/EV-course/wiki/The-basic-differences-between-ICE-vehicles-and-EVs)
+<!--- * [The basic differences between ICE vehicles and EVs](https://github.com/swapnilmankame1995/EV-course/wiki/The-basic-differences-between-ICE-vehicles-and-EVs) -->
 
 **TG 2: Fundamentals, Understand the Basics of an electric vehicle**
 * [Types of Electric Vehicles and their power sources](https://github.com/swapnilmankame1995/EV-course/wiki/Types-of-Electric-Vehicles-and-their-power-sources)
